@@ -1,0 +1,4 @@
+my-data/
+.env
+*.csv
+node_modules/
