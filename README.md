@@ -4,7 +4,7 @@ A simple budgeting app. Open it and see this month's transactions, already sorte
 
 Your data stays with you. There is no account to create, and nothing is sent to whoever shared this with you.
 
-There are two ways to use it. **Start with the first one.** You can always do the second later.
+There are two ways to use it. Using a file from your bank or to link your bank.
 
 | | 1. Use a file from your bank | 2. Link your bank |
 |---|---|---|
